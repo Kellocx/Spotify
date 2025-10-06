@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify</title>
+
+    <!-- link di importazione CDN di BOOTSTRAP   -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="preload" as="style" href="https://bootstrapexamples.com/build/assets/app-a21900a3.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
+    <!--link di imposrtazioe css personale-->
+    <link rel="stylesheet" href="style.css">
+    <!-- importazione google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
+    <!-- link di importazione icone FONT AWESOME  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body class="text-white">
+
+
+
+
+
+    <div class="d-flex">
+        <nav class="sidebar d-flex flex-column flex-shrink-0 position-fixed">
+            <button class="toggle-btn" onclick="toggleSidebar()">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+
+            <div class="p-4">
+                <h4 class="logo-text fw-bold mb-0">NexusFlow</h4>
+                <p class="text-muted small hide-on-collapse">Dashboard</p>
+            </div>
+
+            <div class="nav flex-column">
+                <a href="#" class="sidebar-link active text-decoration-none p-3">
+                    <i class="fas fa-home me-3"></i>
+                    <span class="hide-on-collapse">Dashboard</span>
+                </a>
+                <a href="#" class="sidebar-link text-decoration-none p-3">
+                    <i class="fas fa-chart-bar me-3"></i>
+                    <span class="hide-on-collapse">Analytics</span>
+                </a>
+                <a href="#" class="sidebar-link text-decoration-none p-3">
+                    <i class="fas fa-users me-3"></i>
+                    <span class="hide-on-collapse">Customers</span>
+                </a>
+
+                <a href="#" class="sidebar-link text-decoration-none p-3">
+                    <i class="fas fa-box me-3"></i>
+                    <span class="hide-on-collapse">Products</span>
+                </a>
+                <a href="#" class="sidebar-link text-decoration-none p-3">
+                    <i class="fas fa-gear me-3"></i>
+                    <span class="hide-on-collapse">Settings</span>
+                </a>
+            </div>
+
+
+        </nav>
+
+        <main class="main-content">
+            <div class="container-fluid">
+                <h2>Welcome to NexusFlow</h2>
+                <p class="text-muted">Streamline your workflow with our intuitive dashboard.</p>
+            </div>
+        </main>
+
+        <script>
+            function toggleSidebar() {
+                const sidebar = document.querySelector('.sidebar');
+                sidebar.classList.toggle('collapsed');
+            }
+        </script>
+    </div>
+    </div><!--End div class container-->
+    <!-- link di importazione CDN di Bootstrap   -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,159 @@
+/*Body*/
+html, body{
+    margin: o;
+    padding: 0;
+    height: 100%;
+    overflow-x: hidden;
+    overflow-y: hidden;
+    font-family: "Montserrat, sanserif";
+
+}
+
+/*Sidebar*/
+
+.sidebar {
+    height: 100vh;
+    width: var(--sidebar-width);
+    background: linear-gradient(135deg, #1a1c2e 0%, #16181f 100%);
+    transition: all 0.3s ease;
+    margin-top: 40px;
+}
+
+.sidebar.collapsed {
+    width: var(--sidebar-width-collapsed);
+}
+
+.sidebar-link {
+    margin-top: 0px;
+    color: #a0a3bd;
+    transition: all 0.2s ease;
+    border-radius: 8px;
+    margin-bottom: 60px;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+.sidebar-link:hover {
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.1);
+    transform: translateX(5px);
+}
+.sidebar-link.active {
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.1);
+    transform: translateX(5px);
+}
+a:hover {
+    --bs-link-color-rgb: var(--bs-link-hover-color-rgb);
+}
+
+.flex-column {
+flex-direction: column!important;
+}
+
+/*Brand*/
+.brand {
+    display: flex;
+    align-items: center;
+}
+
+.logo_image{
+margin-top: 5px;
+height: 30px;
+width: 120px;
+margin-left: 15px;
+    
+
+}
+/*Navabar*/
+.navbar{
+    background: 
+      
+    linear-gradient(135deg, #1a1c2e 0%, #16181f 100%);
+        transition: all 0.3s ease;
+    }
+
+    /*Aside*/
+aside {
+    margin-top: 0;
+}
+
+/*Main*/
+main {
+
+    padding-bottom: 100px;
+    height: calc(100vh - 70px);
+    /* altezza schermo meno navbar*/
+}
+/*Card*/
+
+.card {
+    transition: transform 0.3s, box-shadow 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+
+
+.card img {
+
+    transition: filter 0.3s ease;
+}
+
+
+
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 30px rgba(0, 0, 0, 0.2);
+}
+
+
+/*Play icon*/
+.play_icon {
+
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    background-color: #198754;
+    opacity: 0;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+}
+
+
+.card .play_icon {
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+    margin-left: 5px;
+}
+
+.card:hover .play_icon {
+    opacity: 1;
+}
+
+
+.mt_personal{
+    margin-top: 100px;
+    margin-bottom: 15px;
+}
+
+/*Media query*/
+
+
+
+@media (max-width: 768px) {
+    aside{
+        width: 70%;
+
+    }
+}
+.bg_dark{
+    background: #202023;
+}
+.m_personal{
+    margin-bottom: 200px;
+}
+

@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify</title>
+
+    <!-- link di importazione CDN di BOOTSTRAP   -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="preload" as="style" href="https://bootstrapexamples.com/build/assets/app-a21900a3.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
+   <!--link di imposrtazioe css personale-->
+    <link rel="stylesheet" href="style copy.css">
+     <!-- importazione google font -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+     rel="stylesheet">
+    <!-- link di importazione icone FONT AWESOME  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body class="text-white">
+        
+
+    <div class="container-fluid vh-100 d-flex flex-column">
+
+         <!--Navabar-->
+        <nav class="navbar navbar-dark  fixed-top" style="z-index: 1000;">
+                <div class="container-fluid">
+                    <a class="navbar-brand "> <img src="spotify-logo.png" class="logo_image"></a>  
+                </div>
+        </nav>
+        <div class="row sidebar flex-grow-1">
+
+         <!--Sidebar-->
+        <aside class="  col-2 flex-column  p-3 d-none d-md-flex justify-content-between">
+            <div class=" ">
+                    
+                 <ul class="list-unstyled ">
+                     <li><a class=" active text-white d-flex align-items-center text-decoration-none" style=" background: linear-gradient(135deg, #1a1c2e 0%, #16181f 100%);" href="#"><i
+                                        class="fa-solid fa-magnifying-glass me-2 fa-lg"></i><span>Cerca</span></a></li>
+                     <li><a class="text-white d-flex align-items-center text-decoration-none" href="#"><i
+                                        class="fa-solid fa-home me-2"></i><span>Home</span></a></li>
+                     <li><a class="text-white d-flex align-items-center text-decoration-none" href="#"><i
+                                        class="fa-solid fa-music me-2"></i><span>La tua libreria</span></a></li>
+                    <li><a class="text-white d-flex align-items-center text-decoration-none" href="#"><i
+                                        class="fa-solid fa-list me-2"></i><span>Playlist</span></a></li>
+                </ul>
+                        
+                <h6 class="text-white text-uppercase">Ascoltati di recente</h6>
+
+                <ul class="list-unstyled">
+                     <li><a href="#" class="text-white text-decoration-none">M83 <span
+                                        class="d-block small text-uppercase">ARTIST</span></a></li>
+                    <li><a href="#" class="text-white text-decoration-none">Hans Zimmer <span
+                                        class="d-block small text-uppercase">ARTIST</span></a></li>
+                     <li><a href="#" class="text-white text-decoration-none">Lorne Balfe <span
+                                        class="d-block small text-uppercase">ARTIST</span></a></li>
+                     <li><a href="#" class="text-white text-decoration-none">Harry Gregson Williams <span
+                                        class="d-block small text-uppercase">ARTIST</span></a></li>
+                </ul>
+            </div>
+                
+            <div class="m_personal">
+                 <div><i class="fa-solid fa-plus"></i>Nuova Playlist</div>
+                 <div class="mb-2"><i class="fa-solid fa-mobile-screen-button"></i>Installa App</div>
+                 <div><i class="fa-solid fa-user"></i>Laura Guzzo</div>
+             </div>
+
+        </aside>
+         
+                
+            <!--Main-->
+        <main class="col bg-gradient overflow-auto" >
+                <div class="container">
+                    <div class="row">
+
+                         <h1 class="fw-bold mt-3 py-3">Naviga</h1>
+
+                         <div class="d-flex flex-wrap gap-3 text-uppercase my-3">
+                            <a href="#panoramica" class="text-white"> Panoramica </a>
+                            <a href="#podcast" class="text-white"> Poddcast</a>
+                            <a href="#classifiche" class="text-white"> Classifiche</a>
+                            <a href="#generi" class="text-white">Generi e mood </a>
+                            <a href="#uscite" class="text-white">Nuove uscite </a>
+                            <a href="#piu" class="text-white">Più </a>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Card Panoramica-->
+                <section id="Panoramica" class="mb-1">
+                <div class="container py-3">
+
+                         <h2 class="fw-bold border-bottom border-secondary pb-2"> Panoramica</h2>
+
+                    <div class="row row-cols-1 row-cols-sm-3 row-cols-md-3 row-cols-lg-6 g-6">
+                            <div class="col>">
+                                <div class="card bg-dark text-white h-100">
+                                    <img src="image.jpeg" alt="" class="card-img-top">
+                                         <div class="card-body text-center">
+                                            <h6 class="card-title">Daily Mix </h6>
+                                             <p class="small"> Varioous Artists</p>
+                                        </div>
+                                 </div>
+                            </div>
+                                
+                                        <div class="col>">
+                                            <div class="card bg-dark text-white h-100">
+                                                <img src="image.jpeg" alt="" class="card-img-top">
+                                                <div class="card-body text-center">
+                                                    <h6 class="card-title"> Daily Mix</h6>
+                                                    <p class="small">Varioous Artists</p>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="col>">
+                                            <div class="card bg-dark text-white h-100">
+                                                <img src="image.jpeg" alt="" class="card-img-top">
+                                                <div class="card-body text-center">
+                                                    <h6 class="card-title"> Daily Mix</h6>
+                                                    <p class="small">Varioous Artists</p>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="col>">
+                                            <div class="card bg-dark text-white h-100">
+                                                <img src="image.jpeg" alt="" class="card-img-top">
+                                                <div class="card-body text-center">
+                                                    <h6 class="card-title">Daily Mix </h6>
+                                                    <p class="small">Varioous Artists </p>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="col>">
+                                            <div class="card bg-dark text-white h-100">
+                                                <img src="image.jpeg" alt="" class="card-img-top">
+                                                <div class="card-body text-center">
+                                                    <h6 class="card-title">Daily Mix </h6>
+                                                    <p class="small">Varioous Artists</p>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="col>">
+                                            <div class="card bg-dark text-white h-100">
+                                                <img src="image.jpeg" alt="" class="card-img-top">
+                                                <div class="card-body text-center">
+                                                    <h6 class="card-title"> Daily Mix</h6>
+                                                    <p class="small">Varioous Artists</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div><!--End div Row-->
+                         </div><!--End div Container-->
+                            </section>
+                            <!--Card Podcast-->
+                            <section id="podcast" class="mb-1">
+                                <div class="container py-3">
+                                    <h2 class="fw-bold border-bottom border-secondary pb-2"> Podcast</h2>
+                                    <div class="row row-cols-1 row-cols-sm-3 row-cols-md-3 row-cols-lg-6 g-6">
+                                        <div class="col>">
+                                            <div class="card bg-dark text-white h-100">
+                                                <img src="image.jpeg" alt="" class="card-img-top">
+                                                <div class="card-body text-center">
+                                                    <h6 class="card-title">Daily Mix </h6>
+                                                    <p class="small"> Varioous Artists</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                            
+                                        <div class="col>">
+                                            <div class="card bg-dark text-white h-100">
+                                                <img src="image.jpeg" alt="" class="card-img-top">
+                                                <div class="card-body text-center">
+                                                    <h6 class="card-title"> Daily Mix</h6>
+                                                    <p class="small">Varioous Artists</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                            
+                                        <div class="col>">
+                                            <div class="card bg-dark text-white h-100">
+                                                <img src="image.jpeg" alt="" class="card-img-top">
+                                                <div class="card-body text-center">
+                                                    <h6 class="card-title"> Daily Mix</h6>
+                                                    <p class="small"> Varioous Artists</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                            
+                                        <div class="col>">
+                                            <div class="card bg-dark text-white h-100">
+                                                <img src="image.jpeg" alt="" class="card-img-top">
+                                                <div class="card-body text-center">
+                                                    <h6 class="card-title"> Daily Mix</h6>
+                                                    <p class="small">Varioous Artists</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                            
+                                        <div class="col>">
+                                            <div class="card bg-dark text-white h-100">
+                                                <img src="image.jpeg" alt="" class="card-img-top">
+                                                <div class="card-body text-center">
+                                                    <h6 class="card-title">Daily Mix </h6>
+                                                    <p class="small">Varioous Artists</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                            
+                                        <div class="col>">
+                                            <div class="card bg-dark text-white h-100">
+                                                <img src="image.jpeg" alt="" class="card-img-top">
+                                                <div class="card-body text-center">
+                                                    <h6 class="card-title"> Daily Mix</h6>
+                                                    <p class="small"> Varioous Artists</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                            
+                            
+                            
+                                    </div>
+                            </div>
+                            </section>
+
+                            <!-- Card Classifiche-->
+                            <section id="classifiche" class="mb-1">
+                                <div class="container py-3">
+                                    <h2 class="fw-bold border-bottom border-secondary pb-2"> Classifiche</h2>
+                                    <div class="row row-cols-1 row-cols-md-3 row-cols-lg-6 g-6">
+                                        <div class="col>">
+                                            <div class="card bg-dark text-white h-100">
+                                                <img src="image.jpeg" alt="" class="card-img-top">
+                                                <div class="card-body text-center">
+                                                    <h6 class="card-title">Daily Mix </h6>
+                                                    <p class="small"> Varioous Artists</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                            
+                                        <div class="col>">
+                                            <div class="card bg-dark text-white h-100">
+                                                <img src="image.jpeg" alt="" class="card-img-top">
+                                                <div class="card-body text-center">
+                                                <h6 class="card-title">Daily Mix </h6>
+                                                <p class="small"> Varioous Artists</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                            
+                                        <div class="col>">
+                                            <div class="card bg-dark text-white h-100">
+                                                <img src="image.jpeg" alt="" class="card-img-top">
+                                                <div class="card-body text-center">
+                                                    <h6 class="card-title">Daily Mix </h6>
+                                                    <p class="small"> Varioous Artists</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                            
+                                        <div class="col>">
+                                            <div class="card bg-dark text-white h-100">
+                                                <img src="image.jpeg" alt="" class="card-img-top">
+                                                <div class="card-body text-center">
+                                                    <h6 class="card-title">Daily Mix </h6>
+                                                    <p class="small"> Varioous Artists</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                            
+                                        <div class="col>">
+                                            <div class="card bg-dark text-white h-100">
+                                                <img src="image.jpeg" alt="" class="card-img-top">
+                                                <div class="card-body text-center">
+                                                    <h6 class="card-title">Daily Mix </h6>
+                                                    <p class="small"> Varioous Artists</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                            
+                                        <div class="col>">
+                                            <div class="card bg-dark text-white h-100">
+                                                <img src="image.jpeg" alt="" class="card-img-top">
+                                                <div class="card-body text-center">
+                                                    <h6 class="card-title">Daily Mix </h6>
+                                                    <p class="small"> Varioous Artists</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                            
+                            
+                            
+                                    </div>
+                                </div>
+                            </section>
+
+                            <!-- Card generi e mood-->
+                            <section id="generi" class="mb-1">
+                                <div class="container py-3">
+                                    <h2 class="fw-bold border-bottom border-secondary pb-2"> Gemeri e Mood</h2>
+                                    <div class="row row-cols-1 row-cols-md-3 row-cols-lg-6 g-6">
+                                        <div class="col>">
+                                            <div class="card bg-dark text-white h-100">
+                                                <img src="image.jpeg" alt="" class="card-img-top">
+                                                <div class="card-body text-center">
+                                                    <h6 class="card-title">Daily Mix </h6>
+                                                    <p class="small"> Varioous Artists</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                            
+                                        <div class="col>">
+                                            <div class="card bg-dark text-white h-100">
+                                                <img src="image.jpeg" alt="" class="card-img-top">
+                                                <div class="card-body text-center">
+                                                    <h6 class="card-title">Daily Mix </h6>
+                                                    <p class="small"> Varioous Artists</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                            
+                                        <div class="col>">
+                                            <div class="card bg-dark text-white h-100">
+                                                <img src="image.jpeg" alt="" class="card-img-top">
+                                                <div class="card-body text-center">
+                                                <h6 class="card-title">Daily Mix </h6>
+                                                <p class="small"> Varioous Artists</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                            
+                                        <div class="col>">
+                                            <div class="card bg-dark text-white h-100">
+                                                <img src="image.jpeg" alt="" class="card-img-top">
+                                                <div class="card-body text-center">
+                                                    <h6 class="card-title">Daily Mix </h6>
+                                                    <p class="small"> Varioous Artists</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                            
+                                        <div class="col>">
+                                            <div class="card bg-dark text-white h-100">
+                                                <img src="image.jpeg" alt="" class="card-img-top">
+                                                <div class="card-body text-center">
+                                                    <h6 class="card-title">Daily Mix </h6>
+                                                    <p class="small"> Varioous Artists</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                            
+                                        <div class="col>">
+                                            <div class="card bg-dark text-white h-100">
+                                                <img src="image.jpeg" alt="" class="card-img-top">
+                                                <div class="card-body text-center">
+                                                <h6 class="card-title">Daily Mix </h6>
+                                                <p class="small"> Varioous Artists</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                            
+                            
+                            
+                                    </div>
+                                </div>
+                                
+                            </section>
+
+                            <!-- Card Nuove uscite-->
+                            <section id="uscite" class="mb-1">
+                                <div class="container py-3">
+                                    <h2 class="fw-bold border-bottom border-secondary pb-2"> Nuove uscite</h2>
+                                    <div class="row row-cols-1 row-cols-md-3 row-cols-lg-6 g-6">
+                                        <div class="col>">
+                                            <div class="card bg-dark text-white h-100">
+                                                <img src="image.jpeg" alt="" class="card-img-top">
+                                                <div class="card-body text-center">
+                                                    <h6 class="card-title">Daily Mix </h6>
+                                                    <p class="small"> Varioous Artists</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                            
+                                        <div class="col>">
+                                            <div class="card bg-dark text-white h-100">
+                                                <img src="image.jpeg" alt="" class="card-img-top">
+                                                <div class="card-body text-center">
+                                                    <h6 class="card-title">Daily Mix </h6>
+                                                    <p class="small"> Varioous Artists</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                            
+                                        <div class="col>">
+                                            <div class="card bg-dark text-white h-100">
+                                                <img src="image.jpeg" alt="" class="card-img-top">
+                                                <div class="card-body text-center">
+                                                    <h6 class="card-title">Daily Mix </h6>
+                                                    <p class="small"> Varioous Artists</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                            
+                                        <div class="col>">
+                                            <div class="card bg-dark text-white h-100">
+                                                <img src="image.jpeg" alt="" class="card-img-top">
+                                                <div class="card-body text-center">
+                                                <h6 class="card-title">Daily Mix </h6>
+                                                <p class="small"> Varioous Artists</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                            
+                                        <div class="col>">
+                                            <div class="card bg-dark text-white h-100">
+                                                <img src="image.jpeg" alt="" class="card-img-top">
+                                                <div class="card-body text-center">
+                                                    <h6 class="card-title">Daily Mix </h6>
+                                                    <p class="small"> Varioous Artists</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                            
+                                        <div class="col>">
+                                            <div class="card bg-dark text-white h-100">
+                                                <img src="image.jpeg" alt="" class="card-img-top">
+                                                <div class="card-body text-center">
+                                                <h6 class="card-title">Daily Mix </h6>
+                                                <p class="small"> Varioous Artists</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                            
+                            
+                            
+                                    </div>
+                                </div>
+                            
+                            </section>
+
+                            <!-- Card  più-->
+                            <section id="piu" class="mb-1">
+                                <div class="container py-3">
+                                    <h2 class="fw-bold border-bottom border-secondary pb-2"> Più</h2>
+                                    <div class="row row-cols-1 row-cols-md-3 row-cols-lg-6 g-6">
+                                        <div class="col>">
+                                            <div class="card bg-dark text-white h-100">
+                                                <img src="image.jpeg" alt="" class="card-img-top">
+                                                <div class="card-body text-center">
+                                                    <h6 class="card-title">Daily Mix </h6>
+                                                    <p class="small"> Varioous Artists</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                            
+                                        <div class="col>">
+                                            <div class="card bg-dark text-white h-100">
+                                                <img src="image.jpeg" alt="" class="card-img-top">
+                                                <div class="card-body text-center">
+                                                    <h6 class="card-title">Daily Mix </h6>
+                                                    <p class="small"> Varioous Artists</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                
+                                        <div class="col>">
+                                            <div class="card bg-dark text-white h-100">
+                                                <img src="image.jpeg" alt="" class="card-img-top">
+             
+                                                <div class="card-body text-center">
+                                                    <h6 class="card-title">Daily Mix </h6>
+                                                    <p class="small"> Varioous Artists</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                            
+                                        <div class="col>">
+                                            <div class="card bg-dark text-white h-100">
+                                                <img src="image.jpeg" alt="" class="card-img-top">
+                                                <div class="card-body text-center">
+                                                    <h6 class="card-title">Daily Mix </h6>
+                                                    <p class="small"> Varioous Artists</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                            
+                                        <div class="col>">
+                                            <div class="card bg-dark text-white h-100">
+                                                <img src="image.jpeg" alt="" class="card-img-top">
+                                                <div class="card-body text-center">
+                                                <h6 class="card-title">Daily Mix </h6>
+                                                <p class="small"> Varioous Artists</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                            
+                                        <div class="col>">
+                                            <div class="card bg-dark text-white h-100">
+                                                <img src="image.jpeg" alt="" class="card-img-top">
+                                                <div class="card-body text-center">
+                                                <h6 class="card-title">Daily Mix </h6>
+                                                <p class="small"> Varioous Artists</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                            
+                            
+                            
+                                    </div>
+                                </div>
+                            
+                            </section>
+
+        </main>
+                    
+                <!--footer-->
+                <footer class="row bg_dark text-white py-3 align-items-center fixed-bottom mb-3 mt-3" style="z-index: 1001;">
+                    <div class="col-4 d-flex align-items-center">
+                        <img class="me-2" src="https://picsum.photos/40/40" alt="immagine player">
+                        <div class="me-2">
+                            <div class="me-2">Mr.Walker</div>
+                            <small>Wes Montgomery</small>
+                        </div>
+                        <a href="#" class="ms-3 text-white"><i class="fas fa-plus"></i></a>
+                    </div>
+                
+                    <div class="col-4 align-items-center">
+                        <div class="d-flex justify-content-center gap-3 mb-2">
+                            <a href="#" class="text-white"><i class="fa-solid fa-shuffle"></i></a>
+                            <a href="#" class="text-white"><i class="fa-solid fa-backward-step"></i></a>
+                            <a href="#" class=" btn btn-outline-light rounded-circle"><i class="fa-solid fa-play"></i></a>
+                            <a href="#" class="text-white"><i class="fa-solid fa-forward-step"></i></a>
+                            <a href="#" class="text-white"><i class="fa-solid fa-rotate-right"></i></a>
+                        </div>
+                
+                        <div class="d-flex align-items-center justify-content-center gap-2">
+                            <span>4:16</span>
+                            <div class="progress flex-grow-1" style="max-width: 200px; height: 8px;">
+                                <div class="progress-bar bg-success" style="width: 60%;"></div>
+                            </div>
+                            <span>6:34</span>
+                        </div>
+                    </div>
+                
+                    <div class="col-4 align-items-center">
+                        <div class="d-flex justify-content-end gap-3 mb-2">
+                            <a href="#" class="text-white"><i class="fa-solid fa-bars"></i></a>
+                            <a href="#" class="text-white"><i class="fa-solid fa-desktop"></i></a>
+                            <a href="#" class="text-white"><i class="fa-solid fa-volume-high"></i></a>
+                        </div>
+                
+                        <div class="d-flex justify-content-end align-items-center gap-3">
+                            <div class="progress flex-grow-1" style="max-width: 100px; height: 8px;">
+                                <div class="progress-bar bg-success" style="width: 60%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </footer>
+
+         </div><!--End div class row-->
+
+    </div><!--End div class container-->
+    <!-- link di importazione CDN di Bootstrap   -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
